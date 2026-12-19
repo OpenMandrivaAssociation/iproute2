@@ -7,10 +7,10 @@
 Summary:	Advanced IP routing and network device configuration tools
 Name:		iproute2
 Version:	7.1.0
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		Networking/Other
-Url:		https://www.linuxfoundation.org/en/Net:Iproute2
+Url:		https://git.kernel.org/pub/scm/network/iproute2/iproute2.git
 Source0:	https://git.kernel.org/pub/scm/network/iproute2/iproute2.git/snapshot/iproute2-%{version}.tar.gz
 Source1:	cbq-0000.example
 Source2:	avpkt
