@@ -269,7 +269,6 @@ install -m644 %{SOURCE1} %{SOURCE2} %{buildroot}%{_sysconfdir}/sysconfig/cbq
 %{_includedir}/*.h
 %{_includedir}/%{name}/bpf_elf.h
 %{_libdir}/*.a
-%doc %{_mandir}/man3/*
 
 %files doc
 %doc README
